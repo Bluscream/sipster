@@ -28,7 +28,7 @@ rust-i18n.workspace = true
 iced = { version = "0.14", features = ["tokio", "svg", "image", "advanced"] }
 
 # System tray — StatusNotifierItem via ksni (independent background thread via blocking/async-io)
-ksni = { version = "0.3", default-features = false, features = ["async-io", "blocking"] }
+ksni = { version = "0.4", default-features = false, features = ["async-io", "blocking"] }
 # PNG decoding for tray icon pixmap conversion (RGBA → ARGB).
 image = { version = "0.25", default-features = false, features = ["png"] }
 

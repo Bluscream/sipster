@@ -63,7 +63,7 @@ rust-i18n = "4.0"
 # built via cmake in the build-box; that C codec dependency is accepted.
 rvoip-sip = { git = "https://github.com/eisenzopf/rvoip.git", rev = "ed8100ae9e072af9353580e0d3ce09c1e4523cec", features = ["opus"] }
 # OS audio-device bridge (cpal microphone/speaker <-> call AudioStream).
-rvoip-audio-device = { git = "https://github.com/eisenzopf/rvoip.git", rev = "ed8100ae9e072af9353580e0d3ce09c1e4523cec" }
+rvoip-audio-device = { git = "https://github.com/eisenzopf/rvoip.git", rev = "66179c233d08567db42d5373f3d3255b6d9478de" }
 
 # --- Profile Optimizations for Disk Space & Build Speed ---
 
